@@ -1,8 +1,8 @@
-import React from "react";
+import Form from "./components/Form";
 
 const App = () => {
   return (
-    <h1>React Form Validation using TypeScript</h1>
+    <Form />
   );
 };
 
